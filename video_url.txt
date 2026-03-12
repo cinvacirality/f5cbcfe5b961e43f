@@ -1,0 +1,5 @@
+Player URL:
+https://cinvacirality.github.io/player/?list=https://raw.githubusercontent.com/cinvacirality/f5cbcfe5b961e43f/refs/heads/master/github_master.m3u8
+
+Direct Playlist URL:
+https://raw.githubusercontent.com/cinvacirality/f5cbcfe5b961e43f/refs/heads/master/github_master.m3u8
